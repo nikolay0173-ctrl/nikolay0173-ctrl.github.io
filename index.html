@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e2d28">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Видеоинструкции по сборке новогодней карусели и открытки-сюрприза: пошаговые ролики и готовый результат.">
+  <title>Сборка новогодних сувениров — видеоинструкции</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Prata-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/karusel-rezultat.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 4.7c0-.8.9-1.3 1.6-.9l10.1 6.6c.6.4.6 1.3 0 1.7l-10.1 7.1c-.7.5-1.6 0-1.6-.9V4.7Z" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 48 48"><path d="M24 0c1.8 13.3 10.7 22.2 24 24C34.7 25.8 25.8 34.7 24 48 22.2 34.7 13.3 25.8 0 24 13.3 22.2 22.2 13.3 24 0Z" fill="currentColor"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M24 4v40M6.7 14l34.6 20M41.3 14 6.7 34M24 12l-5-4M24 12l5-4M24 36l-5 4M24 36l5 4M11.6 19.3l-6.3.5M11.6 19.3l1.8-6M36.4 28.7l6.3-.5M36.4 28.7l-1.8 6M12.4 28.1l-5.4 3.2M12.4 28.1l-6.4-.6M35.6 19.9l5.4-3.2M35.6 19.9l6.4.6"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21.1 3.6c.4-.2.8.1.7.5l-2.9 16.2c-.1.5-.6.7-1.1.4l-4.7-3.5-2.4 2.3c-.3.3-.8.1-.8-.3l.1-3.8 8.6-8.7c.2-.2 0-.4-.2-.2l-10 6.5-4.3-1.3c-.6-.2-.6-.9 0-1.1l16.9-6Z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Новогодние сувениры — наверх">
+        <span class="brand__mark"><svg aria-hidden="true"><use href="#i-snow"/></svg></span>
+        <span class="brand__text">Новогодние <em>сувениры</em></span>
+      </a>
+      <a class="header-link" href="#videos">
+        Видеоинструкции
+        <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Инструкции по сборке</p>
+          <h1 id="hero-title">Соберите <span>новогоднее чудо</span> своими руками</h1>
+          <p class="hero__lead">Карусель и открытка-сюрприз ждут своего часа. В коротких видео мы шаг за шагом покажем, как превратить детали в маленький праздник.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#videos">
+              <span>Перейти к видео</span>
+              <svg aria-hidden="true"><use href="#i-play"/></svg>
+            </a>
+            <span class="hero__facts"><span>4 видео</span><i></i><span>весь процесс</span></span>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__halo"></div>
+          <div class="hero__rays"></div>
+          <svg class="sparkle sparkle--a"><use href="#i-spark"/></svg>
+          <svg class="sparkle sparkle--b"><use href="#i-spark"/></svg>
+          <svg class="sparkle sparkle--c"><use href="#i-spark"/></svg>
+          <svg class="sparkle sparkle--d"><use href="#i-spark"/></svg>
+
+          <figure class="hero-photo hero-photo--carousel">
+            <img src="assets/karusel-rezultat.webp" width="720" height="960" alt="">
+          </figure>
+          <figure class="hero-photo hero-photo--postcard">
+            <img src="assets/otkrytka-rezultat.webp" width="720" height="960" alt="">
+          </figure>
+
+          <span class="hero-chip hero-chip--carousel">Карусель</span>
+          <span class="hero-chip hero-chip--postcard">Открытка-сюрприз</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="videos" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--berry">Шаг за шагом</p>
+            <h2 id="videos-title">Начнём со сборки</h2>
+          </div>
+          <p class="section-head__note">Ничего не нужно скачивать или устанавливать: выберите сувенир и нажмите на карточку — видео откроется прямо на странице.</p>
+        </div>
+
+        <div class="tutorials">
+          <article class="tutorial">
+            <a class="tutorial__link" href="media/karusel-sborka.mp4" data-video
+               data-src="media/karusel-sborka.mp4" data-poster="assets/karusel-sborka.webp"
+               data-title="Карусель — инструкция по сборке" data-kind="Карусель · инструкция" data-time="6:53">
+              <div class="tutorial__poster">
+                <img src="assets/karusel-sborka.webp" width="720" height="900" decoding="async" alt="Сборка бумажной карусели с красно-белой полосатой крышей">
+                <span class="num">01</span>
+                <span class="time"><svg aria-hidden="true"><use href="#i-clock"/></svg>6:53</span>
+                <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+              </div>
+              <div class="tutorial__body">
+                <p class="tutorial__kicker"><span></span>Карусель</p>
+                <h3>Инструкция<br>по сборке</h3>
+                <p class="tutorial__text">Подробный показ всего процесса — от первых деталей до готовой карусели.</p>
+                <span class="tutorial__more">Смотреть видео<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="tutorial">
+            <a class="tutorial__link" href="media/otkrytka-sborka.mp4" data-video
+               data-src="media/otkrytka-sborka.mp4" data-poster="assets/otkrytka-sborka.webp"
+               data-title="Открытка-сюрприз — инструкция по сборке" data-kind="Открытка · инструкция" data-time="1:40">
+              <div class="tutorial__poster">
+                <img src="assets/otkrytka-sborka.webp" width="720" height="900" decoding="async" alt="Сборка открытки-сюрприза с зимним оформлением">
+                <span class="num">02</span>
+                <span class="time"><svg aria-hidden="true"><use href="#i-clock"/></svg>1:40</span>
+                <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+              </div>
+              <div class="tutorial__body">
+                <p class="tutorial__kicker"><span></span>Открытка-сюрприз</p>
+                <h3>Инструкция<br>по сборке</h3>
+                <p class="tutorial__text">Как собрать открытку с секретом внутри: корпус, подложка и дверцы.</p>
+                <span class="tutorial__more">Смотреть видео<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase" aria-labelledby="results-title">
+      <svg class="showcase__star showcase__star--a" aria-hidden="true"><use href="#i-spark"/></svg>
+      <svg class="showcase__star showcase__star--b" aria-hidden="true"><use href="#i-spark"/></svg>
+      <svg class="showcase__snow" aria-hidden="true"><use href="#i-snow"/></svg>
+
+      <div class="container">
+        <div class="showcase__head">
+          <p class="eyebrow">Так должно получиться</p>
+          <h2 id="results-title">Немного волшебства<br>в финале</h2>
+          <p class="showcase__lead">Два коротких видео — чтобы сверить результат и увидеть, как оживает готовая игрушка.</p>
+        </div>
+
+        <div class="results">
+          <article>
+            <a class="result" href="media/otkrytka-rezultat.mp4" data-video
+               data-src="media/otkrytka-rezultat.mp4" data-poster="assets/otkrytka-rezultat.webp"
+               data-title="Открытка-сюрприз — готовый результат" data-kind="Открытка · результат" data-time="0:25">
+              <div class="result__media">
+                <img src="assets/otkrytka-rezultat.webp" width="720" height="960" decoding="async" alt="Готовая открытка с зимним домиком и окошком-сюрпризом">
+                <span class="time"><svg aria-hidden="true"><use href="#i-clock"/></svg>0:25</span>
+                <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+              </div>
+              <div class="result__caption">
+                <div>
+                  <p class="result__kicker">0:25 · результат</p>
+                  <h3>Открытка-сюрприз</h3>
+                </div>
+                <span class="result__arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </a>
+          </article>
+
+          <article>
+            <a class="result" href="media/karusel-rezultat.mp4" data-video
+               data-src="media/karusel-rezultat.mp4" data-poster="assets/karusel-rezultat.webp"
+               data-title="Карусель — готовый результат" data-kind="Карусель · результат" data-time="0:30">
+              <div class="result__media">
+                <img src="assets/karusel-rezultat.webp" width="720" height="960" decoding="async" alt="Готовая новогодняя карусель с лошадками и красно-белой крышей">
+                <span class="time"><svg aria-hidden="true"><use href="#i-clock"/></svg>0:30</span>
+                <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+              </div>
+              <div class="result__caption">
+                <div>
+                  <p class="result__kicker">0:30 · результат</p>
+                  <h3>Карусель</h3>
+                </div>
+                <span class="result__arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="thanks" aria-labelledby="thanks-title">
+      <div class="container">
+        <div class="thanks__card">
+          <svg class="thanks__snow thanks__snow--left" aria-hidden="true"><use href="#i-snow"/></svg>
+          <svg class="thanks__snow thanks__snow--right" aria-hidden="true"><use href="#i-snow"/></svg>
+          <span class="thanks__icon" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>
+          <p class="eyebrow eyebrow--berry">Для добрых слов</p>
+          <h2 id="thanks-title">Праздник получился?</h2>
+          <p class="thanks__text">Скажите спасибо Николаю — автору идеи и сборки. Ему будет очень приятно узнать, что всё получилось.</p>
+          <a class="btn btn--berry" id="thanks-link" href="https://t.me/nikolaybalabay" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#i-telegram"/></svg>
+            <span>Написать Николаю в Telegram</span>
+          </a>
+          <p class="thanks__note">Откроется личный чат в Telegram</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand"><svg aria-hidden="true"><use href="#i-snow"/></svg>Своими руками</span>
+      <span>Пусть праздник получится особенным</span>
+    </div>
+  </footer>
+
+  <dialog class="player" id="player" aria-labelledby="player-title">
+    <div class="player__panel">
+      <div class="player__top">
+        <div>
+          <p class="player__kind" id="player-kind">Видеоинструкция</p>
+          <h2 id="player-title">Видео</h2>
+        </div>
+        <button class="player__close" type="button" aria-label="Закрыть видео">
+          <svg aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="player__screen">
+        <video id="player-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="player__bottom">
+        <span><svg aria-hidden="true"><use href="#i-play"/></svg>Управление — в плеере видео</span>
+        <span id="player-time">0:00</span>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
