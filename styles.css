@@ -1011,16 +1011,8 @@ button:focus-visible {
 }
 
 .thanks h2 {
-  margin-bottom: 16px;
+  margin-bottom: 28px;
   font-size: clamp(2.15rem, 3.65vw, 3.1rem);
-}
-
-.thanks__text {
-  max-width: 510px;
-  margin: 0 auto 29px;
-  color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.78;
 }
 
 .thanks .btn {
@@ -1768,13 +1760,7 @@ dialog.player::backdrop {
   }
 
   .thanks h2 {
-    margin-bottom: 14px;
-  }
-
-  .thanks__text {
     margin-bottom: 24px;
-    font-size: 0.93rem;
-    line-height: 1.74;
   }
 
   .thanks .btn {
